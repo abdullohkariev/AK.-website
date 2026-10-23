@@ -3,10 +3,10 @@
 (function () {
   var LINKS = {
     email: 'abdullohkariyev9@gmail.com',
-    github: '',    // e.g. 'https://github.com/yourname'
-    linkedin: '',  // e.g. 'https://www.linkedin.com/in/yourname'
-    telegram: '',  // e.g. 'https://t.me/yourname'
-    instagram: ''  // e.g. 'https://instagram.com/yourname'
+    github: 'https://github.com/abdullohkariev',
+    linkedin: 'https://www.linkedin.com/in/abdullohkariev',
+    telegram: 'https://t.me/abdullohkariev',
+    instagram: 'https://www.instagram.com/abdullohkariev9/'
   };
   var root = document.body.getAttribute('data-root') || '';
   var page = document.body.getAttribute('data-page') || '';
